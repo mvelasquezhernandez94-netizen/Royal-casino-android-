@@ -1,1 +1,133 @@
 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROYAL CASINO</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090909;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#111;padding:18px;
+ border-bottom:2px solid #c9a33b;
+ display:flex;align-items:center;
+ justify-content:space-between;
+}
+.logo{color:#e6bd58;font-size:25px;font-weight:bold}
+.crown{font-size:27px}
+nav{
+ display:flex;overflow-x:auto;background:#181818;
+ padding:15px;gap:24px;white-space:nowrap;
+}
+nav a{color:#e6bd58;text-decoration:none;font-weight:bold}
+.hero{
+ margin:15px;padding:25px 15px;
+ text-align:center;border:1px solid #a98732;
+ border-radius:12px;
+ background:linear-gradient(140deg,#29200d,#080808);
+}
+.hero h1{color:#e6bd58;font-size:30px}
+.hero p{color:#ddd}
+.balance{
+ margin:15px;padding:18px;
+ background:#171717;border-radius:12px;
+ text-align:center;border:1px solid #8e702e;
+}
+.balance strong{display:block;color:#e6bd58;font-size:27px;margin-top:8px}
+h2{color:#e6bd58;margin:22px 15px 12px}
+.games{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;padding:12px;
+}
+.game{
+ background:#191919;border:1px solid #765d29;
+ border-radius:12px;text-align:center;
+ padding:22px 8px;
+}
+.game .emoji{font-size:42px}
+.game h3{color:#e6bd58;margin-bottom:8px}
+.game button{
+ background:linear-gradient(90deg,#9b7624,#f1d17a);
+ border:0;border-radius:6px;padding:10px 15px;
+ font-weight:bold;color:#111;
+}
+footer{
+ text-align:center;padding:25px;color:#aaa;
+ border-top:1px solid #725a27;margin-top:20px;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">♛ ROYAL</div>
+ <div class="crown">👑</div>
+</header>
+
+<nav>
+ <a href="#">INICIO</a>
+ <a href="#casino">CASINO</a>
+ <a href="#deportes">DEPORTES</a>
+ <a href="#perfil">MI PERFIL</a>
+</nav>
+
+<section class="hero">
+ <h1>ROYAL CASINO</h1>
+ <p>EL REINO DEL ENTRETENIMIENTO</p>
+ <p>Bienvenido a una experiencia exclusiva.</p>
+</section>
+
+<div class="balance" id="perfil">
+ SALDO DE DEMOSTRACIÓN
+ <strong id="saldo">10.000 PUNTOS</strong>
+ <small>Saldo ficticio, sin valor monetario.</small>
+</div>
+
+<h2 id="casino">♛ JUEGOS DE CASINO</h2>
+
+<div class="games">
+ <div class="game">
+  <div class="emoji">🎰</div>
+  <h3>Tragamonedas</h3>
+  <button onclick="jugar('Tragamonedas')">JUGAR DEMO</button>
+ </div>
+ <div class="game">
+  <div class="emoji">🎡</div>
+  <h3>Ruleta</h3>
+  <button onclick="jugar('Ruleta')">JUGAR DEMO</button>
+ </div>
+ <div class="game">
+  <div class="emoji">🃏</div>
+  <h3>Blackjack</h3>
+  <button onclick="jugar('Blackjack')">JUGAR DEMO</button>
+ </div>
+ <div class="game">
+  <div class="emoji">🎲</div>
+  <h3>Dados</h3>
+  <button onclick="jugar('Dados')">JUGAR DEMO</button>
+ </div>
+</div>
+
+<section class="hero" id="deportes">
+ <h2>DEPORTES</h2>
+ <p>Próximamente: sección de resultados deportivos de demostración.</p>
+</section>
+
+<footer>
+ ROYAL CASINO © 2026<br>
+ Plataforma de entretenimiento de demostración.
+ No acepta apuestas ni dinero real.
+</footer>
+
+<script>
+function jugar(nombre){
+ alert("Bienvenido a "+nombre+" DEMO. Próximamente podrás jugar aquí.");
+}
+</script>
+</body>
+</html>
